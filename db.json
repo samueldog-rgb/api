@@ -1,0 +1,21 @@
+{
+  "tasks": [
+    {
+      "id": "3",
+      "title": "AS"
+    },
+    {
+      "id": "4",
+      "title": "VRum Vrum ligar o carro e sair para o trabalho"
+    },
+    {
+      "title": "aklsdjlaskjdlakjsdçlkajsçd",
+      "id": "acIfUdyFRnY"
+    },
+    {
+      "title": "Ratata",
+      "id": "lFogt6TvLyk"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
